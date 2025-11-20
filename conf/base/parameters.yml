@@ -1,0 +1,4 @@
+# Parameters for data_processing pipeline
+data_processing:
+  feature_multiplier: 1.5
+  group_by_column: "category"

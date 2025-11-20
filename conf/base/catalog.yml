@@ -1,0 +1,18 @@
+# Raw input
+raw_customer_data:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/customers.csv
+
+# Intermediate outputs
+intermediate_cleaned_data:
+  type: pandas.ParquetDataset
+  filepath: data/02_intermediate/cleaned_data.parquet
+
+intermediate_featured_data:
+  type: pandas.ParquetDataset
+  filepath: data/03_primary/featured_data.parquet
+
+# Final output
+final_output:
+  type: pandas.CSVDataset
+  filepath: data/05_model_input/final_output.csv
